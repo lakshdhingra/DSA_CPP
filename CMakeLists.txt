@@ -38,5 +38,35 @@ foreach(FILE ${SOURCE_FILES})
             "Basic Leetcode Ques 50/Subtract_prod_sum_of_digits.cpp"
             "Basic Leetcode Ques 50/Number_of_1_bits.cpp"
             Arrays/Arrays_basic_2.cpp
+            Arrays/Swap_Alternate.cpp
+            "Basic Leetcode Ques 50/Find_Unique_ele_array.cpp"
+            "Basic Leetcode Ques 50/Unique_no_of_occurances.cpp"
+            "Basic Leetcode Ques 50/Find_duplicates.cpp"
+            "Basic Leetcode Ques 50/Find_all_Duplicates_array.cpp"
+            "Basic Leetcode Ques 50/Intersection_2_sorted_arrays.cpp"
+            Binary_Search/Binary_Search_3.cpp
+            "Basic Leetcode Ques 50/Peak_Index_in_Mountain_Array.cpp"
+            "Bubble Sort/Bubble_Sort_unopti.cpp"
+            "Bubble Sort/Bubble_Sort_Opti.cpp"
+            "Insertion Sort/Insertion_Sort.cpp"
+            "STL IN CPP/STL_Vectors.cpp"
+            "STL IN CPP/STL_Deque.cpp"
+            "STL IN CPP/STL_Lists.cpp"
+            "STL IN CPP/STL_Stack.cpp"
+            "STL IN CPP/STL_Queue.cpp"
+            "STL IN CPP/STL_Priority_Queue.cpp"
+            "STL IN CPP/STL_Set.cpp"
+            "STL IN CPP/STL_Map.cpp"
+            "STL IN CPP/STL_Algorithims.cpp"
+            "STL IN CPP/STL_Arrays.cpp"
+            Arrays/Reverse_an_Array.cpp
+            Pointers/Pointers_intro.cpp
+            "Basic Leetcode Ques 50/Merge_Sorted_Array.cpp"
+            "Basic Leetcode Ques 50/Move_Zeroes.cpp"
+            "Basic Leetcode Ques 50/Rotate_An_Array.cpp"
+            "Basic Leetcode Ques 50/Check_Array_Sorted_Rotated.cpp"
+            "Basic Leetcode Ques 50/Sum_Of_2_Array.cpp"
+            Pointers/Pointers_Part_2.cpp
+            "Patterns Intermediate/NOTE.cpp"
     )
 endforeach()

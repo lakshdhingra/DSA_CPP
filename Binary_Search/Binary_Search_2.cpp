@@ -1,7 +1,6 @@
 #include <iostream>
 using namespace std;
 
-
 //yeh toh  hogya for firstoccurance waale part ke liye which is leftside ko shift karna
 int FirstOccurance(int arr[], int n, int key) {
 

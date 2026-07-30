@@ -3,8 +3,6 @@ using namespace std;
 
 //Ques 231 on leetcode
 
-
-
 bool isPowerOfTwo(int number)
 {
     if (number <= 0)
