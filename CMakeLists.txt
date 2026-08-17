@@ -68,5 +68,24 @@ foreach(FILE ${SOURCE_FILES})
             "Basic Leetcode Ques 50/Sum_Of_2_Array.cpp"
             Pointers/Pointers_Part_2.cpp
             "Patterns Intermediate/NOTE.cpp"
+            OOPs/Part_1.cpp
+            "ALL ABOUT CHAR ARR STR/Part_1.cpp"
+            "Basic Leetcode Ques 50/Reverse_String.cpp"
+            "Basic Leetcode Ques 50/Valid Palindrome.cpp"
+            "ALL ABOUT CHAR ARR STR/Part_2.cpp"
+            "Basic Leetcode Ques 50/Reverese_Words_in_String_2.cpp"
+            Pointers/Pointers_parts_3.cpp
+            "Refernce Variable/Refernce_Variable.cpp"
+            Recursion/Recc_Day_1.cpp
+            Recursion/Recc_Day_2.cpp
+            Recursion/Recc_Day_3.cpp
+            Recursion/Recc_Day_4.cpp
+            Recursion/Recc_Day_5.cpp
+            Recursion/Recc_Day_6.cpp
+            Recursion/Recc_Day_7.cpp
+            Recursion/Recc_Day_8.cpp
+            Recursion/Recc_Day_9.cpp
+            Recursion/Recc_Day_10.cpp
+            Macros_Global_var_inline_funct_defalut_args.cpp
     )
 endforeach()
