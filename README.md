@@ -1,41 +1,52 @@
-# 🚀 DSA in C++
+# 🚀 Data Structures & Algorithms in C++
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Status-In%20Progress-success?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Problems-Solving-orange?style=for-the-badge"/>
-</p>
+> A structured collection of my C++ DSA notes, implementations, and LeetCode solutions while preparing for coding interviews.
 
 ---
 
-## 📖 About
+# 📖 About
 
-Welcome to my **Data Structures & Algorithms** repository.
+Welcome to my **Data Structures & Algorithms** repository!
 
-This repository documents my journey of learning DSA in **C++**. It contains my notes, implementations, and solutions to coding problems from various platforms.
+This repository documents my journey of learning **DSA in C++** from scratch. It contains well-organized notes, implementations, STL examples, and coding problems that I solve while learning.
 
-The goal of this repository is to:
+### 🎯 Goals
 
-- 📚 Strengthen DSA fundamentals
+- 📚 Build strong DSA fundamentals
 - 💻 Improve problem-solving skills
+- 🧠 Master the C++ STL
 - 🎯 Prepare for coding interviews
 - 📈 Track my learning progress
+- 📝 Maintain clean revision notes
 
 ---
 
 # 📂 Repository Structure
 
-```
-DSA-CPP
+```text
+DSA_CPP
 │
 ├── Arrays
 ├── Basics
-├── Binary_Search
-├── CPP_BASICS
-├── Patterns Basic
-├── Patterns Intermediate
+├── Binary Search
+├── Bit Manipulation
+├── C++ Basics
+├── Patterns
+├── Pointers
 ├── Selection Sort
-├── Basic Leetcode Ques 50
+├── STL in CPP
+│   ├── STL_Arrays.cpp
+│   ├── STL_Vectors.cpp
+│   ├── STL_Stack.cpp
+│   ├── STL_Queue.cpp
+│   ├── STL_Deque.cpp
+│   ├── STL_Priority_Queue.cpp
+│   ├── STL_Set.cpp
+│   ├── STL_Map.cpp
+│   ├── STL_Lists.cpp
+│   └── STL_Algorithms.cpp
+│
+├── Basic LeetCode Questions
 │
 ├── CMakeLists.txt
 └── README.md
@@ -45,53 +56,65 @@ DSA-CPP
 
 # 📚 Topics Covered
 
-- ✅ C++ Basics
-- ✅ Arrays
-- ✅ Binary Search
-- ✅ Pattern Problems
-- ✅ Selection Sort
-- ✅ Bit Manipulation
-- 🔄 Strings
-- 🔄 Linked List
-- 🔄 Stack
-- 🔄 Queue
-- 🔄 Trees
-- 🔄 Graphs
-- 🔄 Dynamic Programming
+## ✅ Completed
 
----
+- C++ Basics
+- Arrays
+- STL Arrays
+- STL Vectors
+- STL Stack
+- STL Queue
+- STL Deque
+- STL Priority Queue
+- STL Set
+- STL Map
+- STL List
+- STL Algorithms
+- Binary Search
+- Pattern Problems
+- Selection Sort
+- Bit Manipulation
+- Pointers
 
-# 🎯 Current Goals
+## ⏳ Coming Soon
 
-- Solve the Basic LeetCode Questions
-- Build strong DSA fundamentals
-- Learn all major data structures
-- Practice consistently
-- Improve problem-solving speed
+- Strings
+- Linked List
+- Recursion
+- Trees
+- Binary Search Tree
+- Heap
+- Hashing
+- Graphs
+- Dynamic Programming
+- Tries
+- Greedy Algorithms
 
 ---
 
 # 📈 Progress Tracker
 
 | Topic | Status |
-|--------|--------|
+|-------|:------:|
 | C++ Basics | ✅ |
 | Arrays | ✅ |
+| STL | ✅ |
 | Binary Search | ✅ |
 | Patterns | ✅ |
 | Selection Sort | ✅ |
 | Bit Manipulation | ✅ |
+| Pointers | ✅ |
 | Strings | ⏳ |
 | Linked List | ⏳ |
-| Stack | ⏳ |
-| Queue | ⏳ |
+| Recursion | ⏳ |
 | Trees | ⏳ |
+| Heap | ⏳ |
 | Graphs | ⏳ |
 | Dynamic Programming | ⏳ |
 
 ---
 
-# 🛠️ Built With
+# 🛠️ Tech Stack
 
 - C++
 - CLion
@@ -107,8 +130,9 @@ This repository serves as my personal DSA notebook where I regularly:
 
 - Learn new concepts
 - Write clean implementations
-- Solve coding problems
-- Revise important topics
+- Maintain detailed revision notes
+- Solve LeetCode problems
+- Practice interview questions
 - Track my improvement over time
 
 ---
@@ -116,13 +140,18 @@ This repository serves as my personal DSA notebook where I regularly:
 # ⭐ Future Plans
 
 - Add detailed notes for every topic
-- Add time and space complexity for each algorithm
-- Include multiple approaches for problems
-- Organize LeetCode solutions by difficulty
-- Add advanced algorithms
+- Add time & space complexity for every algorithm
+- Add multiple approaches to problems
+- Organize LeetCode solutions by topic and difficulty
+- Add interview questions with explanations
+- Include visual diagrams wherever possible
 
 ---
 
-## ⭐ If you found this repository useful
+# 🌟 Support
 
-Consider giving it a ⭐ to support my learning journey!
+If you found this repository helpful, consider giving it a ⭐ on GitHub.
+
+It motivates me to keep learning and improving the repository.
+
+Happy Coding! 🚀
